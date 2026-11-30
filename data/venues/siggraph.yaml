@@ -20,9 +20,9 @@ editions:
     official_url: https://s2027.siggraph.org
     evidence:
       - url: https://s2027.siggraph.org/program/technical-papers/
-        quote: Submissions
-        fetched_at: 2026-11-22
-        snapshot_hash: aa4c26fe3d6e64a61bd84b43a49c0d7a1d91f748b8e19951891878b26a660e61
+        quote: Timeline
+        fetched_at: 2026-11-30
+        snapshot_hash: 426bd5b066e4bb5ea776ea7306692eeb5e5ba0576cf959bfaeb8c33a3fd05df8
     deadlines:
       - id: siggraph-2027-submissions-form-conflicts
         kind: abstract

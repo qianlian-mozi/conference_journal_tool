@@ -19,8 +19,8 @@ editions:
     evidence:
       - url: https://neurips.cc/Conferences/2026/Dates
         quote: Dates and Deadlines
-        fetched_at: 2026-11-21
-        snapshot_hash: 0f263a4846f4a375a472f2285619c2f1e57e9db797ee52ca5544d25d18de9942
+        fetched_at: 2026-11-30
+        snapshot_hash: ca6a4f8c74229da5203624cc423166dc778f02ac5d09e2c79ed5e284798b9720
     deadlines:
       - id: neurips-2026-paper-abstract-submission-deadline
         kind: abstract

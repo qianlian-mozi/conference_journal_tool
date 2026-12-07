@@ -56,13 +56,11 @@ changes:
       timezone: AoE
       due_utc: 2026-12-19T11:59:00.000Z
       due_source: text
-      raw_text: "[Fri] Dec. 18, 2026: Notification for conditional acceptance or
-        rejection"
+      raw_text: "[Fri] Dec. 18, 2026: Notification for conditional acceptance or rejection"
       status: confirmed
     evidence:
       url: https://eg2027.isti.cnr.it/call-for-papers/
-      quote: "[Fri] Dec. 18, 2026: Notification for conditional acceptance or
-        rejection"
+      quote: "[Fri] Dec. 18, 2026: Notification for conditional acceptance or rejection"
       fetched_at: 2026-11-22
       snapshot_hash: 1ff199a962fb029437a07008cc5ec90270229c86c8cc65e3fbb84c8a640430af
   - id: change-0c8ece25bcf34d5f
@@ -226,13 +224,11 @@ changes:
       timezone: AoE
       due_utc: 2026-10-02T12:59:00.000Z
       due_source: text
-      raw_text: "[Thu] Oct. 1, 2026: Full paper deadline (extended to Oct. 2, 2026,
-        00:59 AoE)"
+      raw_text: "[Thu] Oct. 1, 2026: Full paper deadline (extended to Oct. 2, 2026, 00:59 AoE)"
       status: confirmed
     evidence:
       url: https://eg2027.isti.cnr.it/call-for-papers/
-      quote: "[Thu] Oct. 1, 2026: Full paper deadline (extended to Oct. 2, 2026, 00:59
-        AoE)"
+      quote: "[Thu] Oct. 1, 2026: Full paper deadline (extended to Oct. 2, 2026, 00:59 AoE)"
       fetched_at: 2026-11-22
       snapshot_hash: 1ff199a962fb029437a07008cc5ec90270229c86c8cc65e3fbb84c8a640430af
   - id: change-bc9e6ddb85b6a9dc
@@ -340,3 +336,45 @@ changes:
       quote: Thu, 28 Jan 2027 22:00 +00:00 2027-01-28 22:00
       fetched_at: 2026-11-22
       snapshot_hash: aa4c26fe3d6e64a61bd84b43a49c0d7a1d91f748b8e19951891878b26a660e61
+  - id: change-4b8aca3d2c1a5b27
+    detected_at: 2026-12-07
+    venue_id: iccv
+    edition_id: iccv-2027
+    deadline_id: iccv-2027-demo-acceptance-notification
+    change: added
+    deadline_kind: notification
+    label: Demo Acceptance Notification
+    before: null
+    after:
+      due: 2027-08-15T23:59:59
+      timezone: AoE
+      due_utc: 2027-08-16T11:59:59.000Z
+      due_source: text
+      raw_text: Demo Acceptance Notification Aug 15 '27
+      status: confirmed
+    evidence:
+      url: https://iccv.thecvf.com/Conferences/2027/Dates
+      quote: Demo Acceptance Notification Aug 15 '27
+      fetched_at: 2026-12-07
+      snapshot_hash: 42639f8ef305dc6fd078ab8ca0eeb2ec60c2d80f07665cadcb5a7c66728c7b13
+  - id: change-9b13cdc3123d5aa0
+    detected_at: 2026-12-07
+    venue_id: iccv
+    edition_id: iccv-2027
+    deadline_id: iccv-2027-demo-submission-deadline
+    change: added
+    deadline_kind: paper
+    label: Demo Submission Deadline
+    before: null
+    after:
+      due: 2027-07-14T16:00:00
+      timezone: AoE
+      due_utc: 2027-07-15T04:00:00.000Z
+      due_source: timestamp
+      raw_text: Demo Submission Deadline Jul 15 '27
+      status: confirmed
+    evidence:
+      url: https://iccv.thecvf.com/Conferences/2027/Dates
+      quote: Demo Submission Deadline Jul 15 '27
+      fetched_at: 2026-12-07
+      snapshot_hash: 42639f8ef305dc6fd078ab8ca0eeb2ec60c2d80f07665cadcb5a7c66728c7b13

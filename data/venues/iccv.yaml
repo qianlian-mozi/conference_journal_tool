@@ -11,4 +11,42 @@ official_url: https://iccv.thecvf.com/
 publisher: IEEE / CVF
 submission_model: fixed
 qualifications: []
-editions: []
+editions:
+  - id: iccv-2027
+    year: 2027
+    label: ICCV 2027
+    official_url: https://iccv.thecvf.com/Conferences/2027
+    evidence:
+      - url: https://iccv.thecvf.com/Conferences/2027/Dates
+        quote: Dates and Deadlines
+        fetched_at: 2026-12-07
+        snapshot_hash: 42639f8ef305dc6fd078ab8ca0eeb2ec60c2d80f07665cadcb5a7c66728c7b13
+    deadlines:
+      - id: iccv-2027-demo-submission-deadline
+        kind: paper
+        label: Demo Submission Deadline
+        raw_text: Demo Submission Deadline Jul 15 '27
+        due: 2027-07-14T16:00:00
+        timezone: AoE
+        due_utc: 2027-07-15T04:00:00.000Z
+        due_source: timestamp
+        status: confirmed
+        evidence:
+          url: https://iccv.thecvf.com/Conferences/2027/Dates
+          quote: Demo Submission Deadline Jul 15 '27
+          fetched_at: 2026-12-07
+          snapshot_hash: 42639f8ef305dc6fd078ab8ca0eeb2ec60c2d80f07665cadcb5a7c66728c7b13
+      - id: iccv-2027-demo-acceptance-notification
+        kind: notification
+        label: Demo Acceptance Notification
+        raw_text: Demo Acceptance Notification Aug 15 '27
+        due: 2027-08-15T23:59:59
+        timezone: AoE
+        due_utc: 2027-08-16T11:59:59.000Z
+        due_source: text
+        status: confirmed
+        evidence:
+          url: https://iccv.thecvf.com/Conferences/2027/Dates
+          quote: Demo Acceptance Notification Aug 15 '27
+          fetched_at: 2026-12-07
+          snapshot_hash: 42639f8ef305dc6fd078ab8ca0eeb2ec60c2d80f07665cadcb5a7c66728c7b13

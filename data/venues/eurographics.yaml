@@ -21,8 +21,8 @@ editions:
     evidence:
       - url: https://eg2027.isti.cnr.it/call-for-papers/
         quote: Timeline
-        fetched_at: 2026-11-22
-        snapshot_hash: 1ff199a962fb029437a07008cc5ec90270229c86c8cc65e3fbb84c8a640430af
+        fetched_at: 2026-12-07
+        snapshot_hash: 6ec415351753e105c55da8772a7dbf501ae24eda95332ef127a1f828ef425710
     deadlines:
       - id: eurographics-2027-full-paper-deadline
         kind: paper

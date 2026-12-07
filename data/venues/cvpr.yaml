@@ -22,8 +22,8 @@ editions:
     evidence:
       - url: https://cvpr.thecvf.com/Conferences/2027/Dates
         quote: Dates and Deadlines
-        fetched_at: 2026-11-21
-        snapshot_hash: bf9325da345377afac7cd9df414f8c15d69c1a473302cbe312aff37335536432
+        fetched_at: 2026-12-07
+        snapshot_hash: ccf18c3cab5aaad6a52e011d918bd79790954f81429f4c419564fe05a9eb5904
     deadlines:
       - id: cvpr-2027-paper-registration-deadline
         kind: registration

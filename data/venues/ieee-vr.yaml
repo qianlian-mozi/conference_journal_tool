@@ -18,8 +18,8 @@ editions:
     evidence:
       - url: https://ieeevr.org/2027/contribute/papers/
         quote: Important Dates
-        fetched_at: 2026-11-22
-        snapshot_hash: 91db3677c6853cc353d078083038e8b4a40467f9a2dbb86951bedf45fcad24bf
+        fetched_at: 2026-12-07
+        snapshot_hash: cd01a006c71406bdd4aac2c0f3e3d7a2ec14ccc35ac6e9987d886f8cc04a729f
     deadlines:
       - id: ieee-vr-2027-abstracts-due-required
         kind: abstract

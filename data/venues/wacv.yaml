@@ -18,8 +18,8 @@ editions:
     evidence:
       - url: https://wacv.thecvf.com/Conferences/2027/Dates
         quote: Dates and Deadlines
-        fetched_at: 2026-11-21
-        snapshot_hash: 2f801e26f3e7749f5e120cb1ce485eae7785a854e3a33db26ae54e03b050a9bb
+        fetched_at: 2026-12-14
+        snapshot_hash: 04de61c531a02ad56427e1ae59aa9500449e455b93d656fdc8e21cdfe46f9b28
     deadlines:
       - id: wacv-2027-early-registration-deadline
         kind: registration
@@ -35,6 +35,34 @@ editions:
           quote: Early Registration Deadline Nov 08 '26 04:59 AM UTC
           fetched_at: 2026-11-21
           snapshot_hash: 2f801e26f3e7749f5e120cb1ce485eae7785a854e3a33db26ae54e03b050a9bb
+      - id: wacv-2027-demo-submission-deadline
+        kind: paper
+        label: Demo Submission Deadline
+        raw_text: Demo Submission Deadline Dec 18 '26 (Anywhere on Earth)
+        due: 2026-12-18T23:59:59
+        timezone: AoE
+        due_utc: 2026-12-19T11:59:59.000Z
+        due_source: timestamp
+        status: confirmed
+        evidence:
+          url: https://wacv.thecvf.com/Conferences/2027/Dates
+          quote: Demo Submission Deadline Dec 18 '26 (Anywhere on Earth)
+          fetched_at: 2026-12-14
+          snapshot_hash: 04de61c531a02ad56427e1ae59aa9500449e455b93d656fdc8e21cdfe46f9b28
+      - id: wacv-2027-demo-submission-notification
+        kind: notification
+        label: Demo Submission Notification
+        raw_text: Demo Submission Notification Dec 21 '26 (Anywhere on Earth)
+        due: 2026-12-21T23:59:59
+        timezone: AoE
+        due_utc: 2026-12-22T11:59:59.000Z
+        due_source: text
+        status: confirmed
+        evidence:
+          url: https://wacv.thecvf.com/Conferences/2027/Dates
+          quote: Demo Submission Notification Dec 21 '26 (Anywhere on Earth)
+          fetched_at: 2026-12-14
+          snapshot_hash: 04de61c531a02ad56427e1ae59aa9500449e455b93d656fdc8e21cdfe46f9b28
       - id: wacv-2027-round-1-paper-registration-deadline
         kind: registration
         label: Round 1 Paper Registration Deadline
@@ -91,20 +119,6 @@ editions:
           quote: Round 2 Paper Submissions Aug 28 '26 (Anywhere on Earth)
           fetched_at: 2026-11-21
           snapshot_hash: 2f801e26f3e7749f5e120cb1ce485eae7785a854e3a33db26ae54e03b050a9bb
-      - id: wacv-2027-round-2-reviews-and-final-decisions-to-authors
-        kind: notification
-        label: Round 2 Reviews and Final Decisions to Authors
-        raw_text: Round 2 Reviews and Final Decisions to Authors Oct 14 '26 (Anywhere on Earth)
-        due: 2026-10-14T23:59:59
-        timezone: AoE
-        due_utc: 2026-10-15T11:59:59.000Z
-        due_source: text
-        status: confirmed
-        evidence:
-          url: https://wacv.thecvf.com/Conferences/2027/Dates
-          quote: Round 2 Reviews and Final Decisions to Authors Oct 14 '26 (Anywhere on Earth)
-          fetched_at: 2026-11-21
-          snapshot_hash: 2f801e26f3e7749f5e120cb1ce485eae7785a854e3a33db26ae54e03b050a9bb
       - id: wacv-2027-round-1-final-decisions-released-to-authors
         kind: notification
         label: Round 1 Final Decisions Released to Authors
@@ -117,6 +131,20 @@ editions:
         evidence:
           url: https://wacv.thecvf.com/Conferences/2027/Dates
           quote: Round 1 Final Decisions Released to Authors Oct 14 '26 (Anywhere on Earth)
+          fetched_at: 2026-11-21
+          snapshot_hash: 2f801e26f3e7749f5e120cb1ce485eae7785a854e3a33db26ae54e03b050a9bb
+      - id: wacv-2027-round-2-reviews-and-final-decisions-to-authors
+        kind: notification
+        label: Round 2 Reviews and Final Decisions to Authors
+        raw_text: Round 2 Reviews and Final Decisions to Authors Oct 14 '26 (Anywhere on Earth)
+        due: 2026-10-14T23:59:59
+        timezone: AoE
+        due_utc: 2026-10-15T11:59:59.000Z
+        due_source: text
+        status: confirmed
+        evidence:
+          url: https://wacv.thecvf.com/Conferences/2027/Dates
+          quote: Round 2 Reviews and Final Decisions to Authors Oct 14 '26 (Anywhere on Earth)
           fetched_at: 2026-11-21
           snapshot_hash: 2f801e26f3e7749f5e120cb1ce485eae7785a854e3a33db26ae54e03b050a9bb
       - id: wacv-2027-camera-ready-both-rounds

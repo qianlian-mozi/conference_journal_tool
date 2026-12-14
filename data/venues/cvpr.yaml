@@ -22,8 +22,8 @@ editions:
     evidence:
       - url: https://cvpr.thecvf.com/Conferences/2027/Dates
         quote: Dates and Deadlines
-        fetched_at: 2026-11-21
-        snapshot_hash: bf9325da345377afac7cd9df414f8c15d69c1a473302cbe312aff37335536432
+        fetched_at: 2026-12-14
+        snapshot_hash: 1729430c3d808cc4582726067cd4c626e7ebf4ff954e496ffe4f9f997e162734
     deadlines:
       - id: cvpr-2027-paper-registration-deadline
         kind: registration
@@ -81,6 +81,20 @@ editions:
           quote: Final Decisions Feb 25 '27 (Anywhere on Earth)
           fetched_at: 2026-11-21
           snapshot_hash: bf9325da345377afac7cd9df414f8c15d69c1a473302cbe312aff37335536432
+      - id: cvpr-2027-early-registration-deadline
+        kind: registration
+        label: Early Registration Deadline
+        raw_text: Early Registration Deadline May 08 '27 06:59 AM UTC
+        due: 2027-05-08T06:59:00
+        timezone: UTC
+        due_utc: 2027-05-08T06:59:00.000Z
+        due_source: timestamp
+        status: confirmed
+        evidence:
+          url: https://cvpr.thecvf.com/Conferences/2027/Dates
+          quote: Early Registration Deadline May 08 '27 06:59 AM UTC
+          fetched_at: 2026-12-14
+          snapshot_hash: 1729430c3d808cc4582726067cd4c626e7ebf4ff954e496ffe4f9f997e162734
       - id: cvpr-2027-reviews-released
         kind: other
         label: Reviews Released

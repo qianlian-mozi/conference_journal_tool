@@ -21,8 +21,8 @@ editions:
     evidence:
       - url: https://3dvconf.github.io/2027/dates/
         quote: Important Dates
-        fetched_at: 2026-11-21
-        snapshot_hash: cc0c4ee58d6ff037834faf676a0790c3bb02828a13779a65583c27222fca72bd
+        fetched_at: 2026-12-14
+        snapshot_hash: b17dba12a5fdf066459f1610298057367b5c62d4868eefabf7fbdc45a7e29bdf
     deadlines:
       - id: 3dv-2027-abstract-registration
         kind: abstract

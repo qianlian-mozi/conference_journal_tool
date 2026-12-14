@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+Technical Papers - SIGGRAPH 2027
+Skip Navigation
+Select submissions are now open! Submit your best work to SIGGRAPH 2027.
+Submit
+[login_reg_status]
+SIGGRAPH 2027
+Conference
+General Conference Information
+Why Attend?
+Sustainability
+Programs
+ACM SIGGRAPH 365
+Exhibit
+Exhibit at SIGGRAPH
+Attend
+Travel
+Hotels
+International Visitors
+Safety
+Volunteer
+SIGGRAPH 2027 Committee
+Conference Volunteer Opportunities
+ACM SIGGRAPH Volunteer Opportunities
+Submit
+Register
+search
+Menu
+Question What’s Possible
+Technical Papers
+Today’s research shapes tomorrow’s possibilities.
+A cornerstone of SIGGRAPH, the Technical Papers program presents groundbreaking scholarly research advancing computer graphics and interactive techniques. From foundational discoveries to emerging approaches and real-world applications, Technical Papers explores ideas that deepen our understanding, challenge established thinking, and open new directions across disciplines.
+Share original research with a global community of experts — or discover the breakthroughs redefining how we create, visualize, interact with, and understand the world around us.
+Technical Papers Call for Submission
+Main Changes in 2027
+Single submission track, with two potential acceptance decisions: Conference or Journal
+Consolidated desk rejection policy
+Mandatory author commitment to review
+Published prior work cut-off date: 14 December 2026
+Submit to Technical Papers
+The SIGGRAPH 2027 Technical Papers program spans areas including but not limited to animation, simulation, imaging, geometry, modeling, rendering, human-computer interaction, VR/AR/MR, haptics, fabrication, visualization, audio, optics, graphics programming languages, graphics hardware, immersive experiences, computer graphics for AI, and AI for computer graphics.
+Creating connections and fostering collaborations through computer graphics and interactive techniques starts with you and your contributions to SIGGRAPH 2027. We look forward to receiving your submission.
+At SIGGRAPH 2027, the Technical Papers program has a single submission track. Accepted papers are published either as Journal Papers (ACM Transactions on Graphics) or as Conference Papers (SIGGRAPH 2027 Conference Proceedings).
+Journal Papers are expected to satisfy the ACM TOG criteria of excellence established over the years, and present novel, well-validated, and comprehensively described research advancing computer graphics and interactive techniques. Papers accepted as Journal Papers will be published in the SIGGRAPH 2027 issue of ACM TOG.
+Conference Papers are expected to present novel research advancing computer graphics and interactive techniques at the same level of excellence as the Journal Papers. However, the evidence supporting these advances might not be as comprehensive as expected for Journal Papers. A paper can be accepted as a Conference Paper only if it contains important new ideas with the potential to significantly advance the state of the art, and if the submitted version is at most nine pages long, excluding references (see the table below and “Paper Length”). Papers accepted as Conference Papers will be published in the SIGGRAPH 2027 Conference Proceedings.
+Authors do not choose a track at submission time, and there is no page limit. Every submission is considered for acceptance as a Journal Paper; submissions of at most nine pages, excluding references, can also be accepted as a Conference Paper, as described in “The Review Process” below.
+The review process, deadline, and papers committee are the same for all submissions, and all submissions are evaluated against the same SIGGRAPH standard for acceptance. Reviewers provide a recommendation to accept or reject a submission as a Journal Paper. Eligible submissions that are rejected as a Journal Paper but whose primary weakness is insufficient validation or comparisons may instead be accepted as a Conference Paper by the Technical Papers Committee. Acceptance as a Conference Paper is considered only after the rebuttal, for eligible submissions whose primary weakness is insufficient validation or comparisons.
+The differences between the two types of acceptance are outlined below.
+Journal Papers
+Conference Papers
+All submissions are held to the same standard: the work is expected to be novel and advance the state of the art.
+Ideas are extensively tried and tested, and the paper is complete and comprehensive.
+The work has a shorter validation and/or less comparisons than what’s expected in a Journal Paper.
+No maximum (or minimum) page length, but length commensurate with contribution.
+Only submissions of at most nine pages, excluding references, are eligible. There is no limit on the length of the references. Figures and tables included in the main document count toward the nine pages. Appendices in the main document are not allowed.
+ACM OPEN ACCESS
+See “ACM’s Open Access Publishing Model” below under the “Publication” tab.
+Published in ACM Transactions on Graphics (TOG)
+Published in SIGGRAPH Conference Proceedings.
+Tamy Boubekeur
+SIGGRAPH 2027 Technical Papers Chair
+Etienne Vouga
+SIGGRAPH 2027 Technical Papers Assistant Chair
+Online Submission System
+Technical Papers FAQ
+Reviewer Instructions
+Anonymity Policy
+Expand All
+How to Submit
+To start, read the information below about how to prepare your submission, including information on formatting, anonymity, and resubmissions. Then log in to the Submission Portal, select the “New Submission” tab, and select the Technical Papers submission form. You will be asked for basic information about your submission.
+To see what you will need to submit, view the Sample Form (Stage 1). Creating a submission form will assign your submission a paper ID, which must be included in your submitted paper.
+Deadlines
+All deadlines are 22:00 UTC/GMT unless otherwise noted.
+21 January 2027: Submission form deadline
+Deadline for creating the submission form with the title, abstract, topic areas, and complete list of co-authors. Once the submission form deadline has passed, the list of authors can no longer be edited. No new submissions can be added after the submission form deadline.
+28 January 2027: Paper deadline
+Deadline for the complete submission, including either the paper PDF or an MD5 checksum (which will be required in lieu of the actual files starting at some point on this day). If you wish to submit supplemental material (additional details or comparisons, movies, code, data, etc.), these files (or their MD5 checksums) must also be uploaded by this date and time. To see what you will need to submit, view the sample form (Stage 2).
+29 January 2027: Upload and Conflicts deadline
+Deadline for uploading all materials if you used MD5 checksums. No new or changed material may be uploaded. Only files matching MD5 checksums submitted the previous day are valid. Furthermore, by this time, each co-author has to specify conflicts of interest and expertise keywords. If no conflicts or keywords are specified, the paper will be automatically rejected. Lastly, by this deadline, each co-author has to validate on Linklings (see “Linklings – My submissions” to confirm the acknowledgement for each submission) their commitment to review for the SIGGRAPH 2027 Technical Papers program, for each submission they co-author. If a co-author does not fill the commitment field by this time, the paper will be rejected. There will be no exception.
+English Review Service
+Non-native English speakers may optionally use the English Review Service to help improve the text of submissions. Please note that this process takes time, so plan far ahead to meet the submission deadline.
+Back to Top
+Review Process
+All submitted papers will receive four full reviews, all double-blind, and will be evaluated by the Technical Papers Committee.
+Reviewers evaluate every submission against the same SIGGRAPH standard (Journal Papers) for acceptance and provide a single overall recommendation (from Strong Accept to Strong Reject); they do not recommend a type of acceptance. In addition, reviewers recommending rejection indicate whether the primary reason for their recommendation is insufficient validation or comparisons. This answer is used to identify submissions that may be accepted as Conference Papers (see “The Review Process” in the Evaluation section), thereby allowing publication of riskier/earlier-stage work that contains important new ideas. Reviewers cannot request that authors cut down their paper to nine pages so that it can be considered for Conference Paper acceptance and must evaluate the submission as is.
+Both types of acceptance continue the SIGGRAPH Technical Papers program from previous years, publishing high-quality, groundbreaking, and impactful research that is presented at SIGGRAPH. Journal Papers will be published in the ACM Transactions on Graphics. Conference Papers will be published in the SIGGRAPH Conference Proceedings in the ACM Digital Library.
+Back to Top
+Submission Policy
+Double Submissions
+By submitting a manuscript to the SIGGRAPH Technical Papers program, authors acknowledge that the technical contributions they claim have not been previously published or accepted for publication in another peer-reviewed venue and that no manuscript substantially similar in content is currently under review or will be submitted to any peer-reviewed venue during the SIGGRAPH review period. Violations constitute grounds for immediate rejection. If you wish to submit revised or extended versions of conference or workshop papers, please directly submit to TOG instead of SIGGRAPH.
+Plagiarism
+A submission to the SIGGRAPH Technical Papers program should describe an original work of the authors. Authors must not use ideas or content originating from others without properly crediting their original sources. Note that such sources are not limited to peer-reviewed publications, but also include patents, textbooks, technical reports, theses, unpublished work posted on arXiv, as well as other posts on the World Wide Web. Failure to comply with this requirement will be considered plagiarism and result in rejection. For more details, please consult the guidance provided by ACM.
+Anonymity
+The SIGGRAPH review process is double-blind: The committee members and external reviewers do not know the identity of the authors, and the authors do not know the identity of the reviewers. This anonymity is an integral part of an objective and fair review process, so authors are required to take all measures to preserve their anonymity. Specific instructions for preserving anonymity in your submission are discussed in the Submission Requirements section. Rules on how to preserve anonymity before and after submission when communicating about the work with others are set forth in the SIGGRAPH 2027 anonymity policy. Authors are expected to familiarize themselves with the policy and strictly adhere to it. If an anonymity violation (e.g., authors’ names in the paper) is detected during the review process, the paper will be rejected.
+Citing and Comparing to Prior Art, including Prepublications
+Authors are expected to cite, discuss differences and novelty, and compare results, if applicable and feasible, with respect to relevant existing publications, provided they have been published in a peer-reviewed venue before the SIGGRAPH submission deadline. This also applies to patents, which undergo a professional review process. While quantitative and qualitative comparisons to published results can be reasonably requested by reviewers, authors are NOT required to compare to methods without published code or data, e.g., by reimplementing the methods.
+Papers published after 14 December 2026 will generally not be considered as prior work in the sense that the submission will not be rejected for lack of comparisons to such papers. Authors are still expected to cite and discuss any paper that influenced the submission. Submissions that are very similar to papers published after 14 December 2026 will undergo additional scrutiny to prevent cases of plagiarism and missing credit.
+Prepublications include technical reports and other non-peer-reviewed publications, especially papers posted on arXiv. With the rapid progress of search engines and the increased perusal of arXiv papers by the scientific community, asking authors to thoroughly compare their work to these prepublications imposes an unreasonable burden: a seemingly relevant report that is incomplete in its disclosure or validation might appear online shortly before the deadline. While peer-reviewed publications are certainly not immune to these shortcomings, they have, at least, been judged sufficiently complete and valid by a group of peers.
+Consequently, authors are not required to discuss and compare their work with recent prepublications (arXiv, technical reports, theses, etc.), although they must properly cite those that inspired them (see “Plagiarism” above). We nevertheless encourage authors to mention all related works they are aware of as good academic practice dictates. With new works posted on arXiv on a daily basis, it is increasingly likely that reviewers might point out similarities between the submitted work and online reports that have been missed by the authors. In this case, authors of conditionally accepted papers should be prepared to cite these prepublications in their final revision as concurrent work, without the burden of having to detail how their work compares to or differs from these prepublications.
+Citing Own Prior Art
+When citing already published work by the same (or an overlapping) group of authors, the citation should refer to that work in the third person, just as it would refer to any other previously published work by a completely different set of authors. For other relevant work from the same (or overlapping) author(s) as the submission, we distinguish between two cases: (A) works that have been submitted for publication elsewhere, but have some relevance to and/or overlap with the submission; and (B) largely overlapping prepublications that are available online at the time of submission (arXiv, technical report, thesis, etc.).
+For case (A), the other work (e.g., tech report, arXiv posting) should be cited anonymously, as well as provided as anonymous supplementary material. The authors must convince the reviewers that the current submission is sufficiently different from the other work, which can be done using an anonymous cover letter that outlines the differences. Failure to follow this policy may lead to desk rejection without review.
+For case (B), these earlier or largely similar versions of the submission that are publicly available (on arXiv, as a technical report, etc.) should NOT be cited in the submission, as this would identify the authors. Instead, these prepublications must be listed in the appropriate field of the submission form, titled “Prepublication.” This field is not visible to reviewers.
+Ethics
+Computer graphics have an increasing societal impact. Authors should be aware of the ACM Code of Ethics and Professional Conduct and adhere to it. Authors should also adhere to the ACM Publications Policy on Research Involving Human Participants and Subjects if human subjects are involved in their research. The Technical Papers Committee will judge each submission solely based on its technical merits and novelty. If a submission that the Technical Papers Committee recommends to accept raises an ethical issue, it will be forwarded to a relevant ACM body for ethics evaluation. This body can recommend changes to the submission or, in extreme cases, reject the work. The Technical Papers Chair will make the final decision in these cases.
+Use of Generative AI/LLMs
+ACM has strict policies on the use of Generative AI tools like LLMs when preparing manuscripts. Please refer to the ACM Policy on Authorship and the Frequently Asked Questions for that policy for more details. In particular, the policy requires authors to disclose any use of Generative AI tools in the submission if they are used to generate new content (i.e., beyond the use of grammar corrections). Furthermore, authors are responsible for any misrepresentation, factual inaccuracy, or plagiarism in their submission. Papers containing citations of non-existent material or obvious factual inaccuracies will be immediately rejected when found. Note that the injection of hidden text/prompts to influence reviewers/automated tools is strictly prohibited and will lead to rejection without review, with further sanctions/penalties for the authors.
+Lobbying Reviewers
+It is strictly prohibited to make any attempt to intervene in the review process. For example, it is inappropriate for an author to contact a committee member or a person they suspect to be a reviewer during the review process and mention the author’s own submission, even if the author does not explicitly ask for a favor. Committee members and reviewers will be asked to report such incidents and all the submissions co-authored by the author will be immediately rejected.
+Back to Top
+Submission Requirements
+Submission Format
+Technical Papers authors should prepare their documents according to the ACM SIGGRAPH publication guidelines. All submissions should be prepared in ACM double-column format. For convenience, we recommend using the provided “acmtog” LaTeX Article Template Style, which is already in the correct format. The other templates (e.g., Word, Overleaf) might need adaptation to obtain a double-column format. Please pay particular attention to the citation format for prior ACM SIGGRAPH / SIGGRAPH Asia Conference Papers, as specified in the ACM SIGGRAPH publication guidelines, because the proper format varies depending on the year of publication.
+If you use LaTeX, please anonymize your initial submission with the following
+\documentclass command:
+\documentclass[acmtog,anonymous,review]{acmart}
+and add your assigned paper ID with:
+\acmSubmissionID{paper ID}
+Authors who use LaTeX must make certain that any packages they use in their paper are part of The ACM Publishing System (TAPS) list of accepted LaTeX packages. — https://authors.acm.org/proceedings/production-information/accepted-latex-packages. TAPS will refuse submissions that use packages that are not part of this list. Authors can request that packages be added — see the documentation for information on that request process.
+Papers that do not conform to these instructions (e.g., wrong citation format) will be desk rejected.
+Please ensure that you are using version 2.21 or higher of the “acmart” class; earlier versions of the article template will not produce a valid submission. Download the latest acmart class along with other necessary materials here. A LaTeX submission template is provided for your convenience. We recommend using the LuaLaTeX compiler with TeX Live, version 2025 or newer, for preparing your article. This will help ACM in implementing a workflow that produces accessible PDFs by default.
+Authors are required to submit fully formatted papers, with graphs, images, and other special areas arranged as intended for final publication, using the ACM SIGGRAPH paper preparation guidelines. Be sure that all pages are numbered and contain your paper’s ID number. You should obtain this paper ID by completing the Online Submission Form before finalizing your paper. If your paper is accepted, you will receive instructions for formatting the final version, which will be different because, among other things, the authors’ names and affiliations will be included, and the pages will not be numbered.
+Authors must submit their papers electronically. The only allowable format is Adobe PDF. The supplemental materials (anything except the paper) should also be submitted electronically. See How to Submit for more information. For videos, we strongly encourage MP4, and for still images, we strongly encourage JPG or PNG. If you use another format, you are not guaranteed that reviewers will view them. In preparing videos, please choose a reasonable frame size and rate, but be prepared to submit a higher-resolution video if a section of your video is selected for the Papers Preview section of the Electronic Theater.
+Preserving Anonymity in the Submission
+Remove any information from your submission materials (paper, video, images, data, code, etc.) that identifies you, any of the other authors, and any of your institutions or places of work. In addition to not listing your names and affiliations in the paper, please omit acknowledgements (you will be able to add them back upon acceptance). If you are a well-known author with a possibly recognizable voice, do not narrate your video; get someone else to do it. You must reference all relevant work completely, including your own and that of the other authors. The detailed policy on how to cite these papers, including prepublications (arXiv, technical reports, etc.), theses, submitted work, and published work, is described in the “Citing Own Prior Art” section in the Submission Policy. Please read the instructions carefully before submitting your work. Violation of anonymity will lead to a desk rejection of the submission.
+We strongly discourage authors from including any URLs referring to websites that contain vital material for their submissions. The code/data should be submitted as part of the supplementary material. If this is not possible (e.g., a large data set beyond the capacity of the submission server), you may add a link to a fully anonymized code/data repository that provides a verifiable timestamp before the submission deadline (e.g., a GitHub repository on a branch that is not modified after the deadline). However, we recommend instead submitting a representative sample of the data set as supplemental material whenever possible. SIGGRAPH reviewers are instructed to ignore URLs in paper submissions unless the information is deemed absolutely necessary for their review. Such decisions are made completely at the reviewers’ discretion. Furthermore, if reviewers discover the identity of authors through such an external link or notice that the material has been modified after the deadline, the paper will be desk-rejected.
+Please keep the PDF version anonymous. In particular, under some operating systems, the “properties” of a PDF file may contain the creator’s name. Make sure that no submitted files contain any information about the authors in the metadata. Also, Version 7 PDF files allow inclusion of a script that will contact the author each time the file is opened. Do not include this script in your PDF file; if we find it, we will reject your paper without review.
+Paper Length
+Submissions have no maximum (or minimum) length. Have a look at previous proceedings to get a sense of the range of paper lengths, where typical lengths are between eight and 12 pages, not including references, though the variation is large. For Journal Papers that are conditionally accepted, the final paper length may increase when approved by the primary reviewer.
+However, only submissions that are at most nine pages long, excluding references, are eligible for acceptance as a Conference Paper. There is no limit on the length of the reference section. Figures and tables, included in the main document count toward the nine pages; we encourage authors to place figures where they best support the text rather than grouping them at the end. No appendices are allowed in the main document. Submissions longer than nine pages are reviewed in exactly the same way and are considered for acceptance as Journal Papers. Post-acceptance, authors of accepted Conference Papers can add one additional page to the final-format papers to accommodate the author list, author affiliations, copyright, and acknowledgements (no other content should be added, i.e., the anonymous version still needs to fulfill the length requirements discussed above).
+The submitted paper should stand on its own, allowing evaluation of the main ideas without reliance on supplemental material. For example, main results and discussion of the method must be in the submission; extra ablation studies, additional comparisons, implementation details, and similar material can be provided in the supplemental material. Animated results may be included as an accompanying video.
+For all submissions, clarity of writing is considered vital to a high-quality submission. Papers may be perceived as too long if they are repetitive or verbose, or too short if they omit important details or neglect relevant prior art.
+Companion Videos
+Papers may be accompanied by a video that is five minutes or less in duration. In recent years, well over half of the accepted papers were accompanied by some kind of video material. To the extent possible, accepted papers should stand on their own, with the video providing supplementary information or visual confirmation of results. However, it is fine to refer to the video in the paper, in which case the video should be submitted under Supplementary Materials, part A in the submission form, as described below. A video should not be included in a submission unless substantively similar footage can later publicly appear in the ACM Digital Library. If your paper is accepted and you cannot comply with this requirement because of copyright or permission problems, your paper’s acceptance will be rescinded.
+See also the Publication tab below that explains how the publication rights and licensing are handled for the companion videos.
+Supplemental Materials
+Authors are invited, but not required, to include supplemental materials in any (or all) of the following forms:
+Supplemental video (up to 500MB)
+Code and data files, so that reviewers can reproduce results in the paper (single zip file, up to 500MB).
+Additional implementation details, ablations, comparisons, images or videos, related papers, derivations, or results (single zip or PDF file, up to 500MB)
+These materials will be viewed only at the discretion of the reviewers, who are only obligated to read the paper itself. These materials must be anonymized so that they can be made available to all reviewers. For the particular case of data sets that may exceed the 500MB limit, authors are encouraged to submit a representative sample of the data set so that reviewers can extrapolate and assess its quality and diversity, in the limit of 500MB.
+By default, anonymous supplemental materials are considered part of the submission, and you are committed to providing these materials to the ACM Digital Library if your paper is accepted. This may include the supplemental video, source code, result images, text files such as detailed user-study results and/or other appendices associated with your submission.
+However, it is also possible to submit anonymous materials intended to help the review process that are not published in the ACM Digital Library if the paper is accepted. These include anonymized versions of related papers from the same authors currently under review or in press elsewhere, together with an anonymous cover letter that outlines the differences between the submission and these other papers. In case of resubmission with reviewer continuity, these also include the cover letter explaining how you considered previous reviews and listing the improvements in your method. For such content – not meant to be published – authors must clearly and explicitly label the content “For review only,” either in the files themselves or in a README.
+See also the Publication tab below that explains how the publication rights and licensing are handled for the companion videos.
+Resubmissions
+If your paper is a revision of a paper that has previously been submitted to a SIGGRAPH or SIGGRAPH Asia conference, we recommend (but do not require) that when you fill out the submission form you identify it as a resubmission, and select the option that allows the previous review materials (reviews, reviewer discussions, summaries, etc.) to be made available to the Technical Papers Committee. Please indicate the latest conference that your paper was submitted to and its paper ID at the time. If you choose to use this option, your paper may be assigned to some or all of the previous reviewers, and all reviewers will have access to suitably anonymized versions of the prior review materials. We encourage you to choose this option if you consider the paper to be derived from the previous version, even if the paper has been substantially rewritten and authors have been added. It will result in more consistent reviews and decrease the chance that a new set of reviewers will want completely different changes than those you made in response to the reviews of your earlier submissions. This option also has the added side benefit of reducing the overall burden on the volunteer reviewing community. Note that simply responding to all earlier criticisms will not guarantee acceptance. If you resubmit with reviewer continuity, you should include a cover letter within the anonymous supplementary materials, Part B, in order to explain the changes you made to the paper and how you improved your work and its exposition since the last review cycle. If you resubmit without continuity, you may still choose to submit a similar anonymous cover letter to make it easier for recurring reviewers to understand the changes that have been made since the previous submission.
+Back to Top
+Evaluation
+The Technical Papers Committee and a set of external (i.e., tertiary) reviewers, both consisting of recognized experts, will review submitted papers. Then, at the committee meeting, the committee will select the papers to be presented at SIGGRAPH 2027 and published in either a special issue of ACM Transactions on Graphics or in the SIGGRAPH Conference Proceedings in the ACM Digital Library.
+The Technical Papers review process will be conducted by (1) the Technical Papers Chair, who was chosen by the SIGGRAPH 2027 Conference Chair and approved by the ACM SIGGRAPH Executive Committee and its Conference Advisory Group; (2) the Assistant Technical Papers Chair, chosen by the Technical Papers Chair; (3) the Technical Papers Advisory Board, consisting of past and future Technical Papers Chairs and other trusted and experienced advisors, chosen by the SIGGRAPH 2027 Technical Papers Chair; (4) the Technical Papers Committee, chosen by the Technical Papers Chair with the assistance of the members of the Technical Papers Advisory Board, and consisting of about 130 people whose expertise spans the entire field. The Technical Papers Chair will work with the Technical Papers Committee and the tertiary reviewers to evaluate each valid submission.
+The Review Process
+After the submission deadline, the Technical Papers Chair and several others selected by the Technical Papers Chair will conduct the paper sort. During this meeting, they assign each paper to two senior reviewers, called the primary and secondary reviewers, who are members of the Technical Papers Committee. All parties participating in the review process enter their conflict-of-interest data into the submission system ahead of time. The Technical Papers Chair does not make assignments or review papers. Rather, it is the job of the chair to facilitate the process. Papers that are inappropriate may be desk rejected during this assignment process without being sent to any senior reviewers. Papers rejected at this stage would include those that are clearly off topic for SIGGRAPH 2027, discovered to have been published previously or to have been submitted simultaneously to another conference or journal, found to break anonymity or format requirements in the submission, or clearly below the minimum quality standard of a SIGGRAPH paper. For more details, see Submission Policy, Desk-Reject Conditions below and Technical Papers FAQ.
+The two assigned senior reviewers may, upon conferring with each other and the Technical Papers Chair, recommend a paper to be rejected without additional review. A paper will normally be rejected at this stage only if it falls into one of the categories listed in phase one, but this fact was not detected during the paper sort.
+Each paper is distributed to three or more additional experts, called tertiary reviewers. These reviewers are selected by the primary and the secondary reviewers. The identity of the authors is not revealed to any of the reviewers. The primary and the secondary reviewers are warned by the submission system, Linklings, if their selection of tertiary reviewers would result in a conflict of interest. For each reviewed paper, all tertiary reviewers and the secondary write full reviews. See the Review Form and Reviewer Instructions. While the primary does not write a full review, they will still read the paper, all reviews, and rebuttal and will moderate the discussion between the four reviewers who wrote full reviews. Thus, at least four full reviews are written for each paper that has not been rejected during phases one and two, and two senior reviewers will actively monitor the discussion of every paper. In unusual cases, such as when a tertiary reviewer fails to deliver a review on time, papers may receive less than four reviews. However, if a paper receives fewer than four reviews, additional reviewers will be found, possibly from the committee. For more details, see the Review Process section in the Technical Papers FAQ.
+After all reviews are complete, the review system allows the authors access to the reviews and scores for their papers on 8 March 2027. Then, authors have until 15 March 2027, 22:00 UTC/GMT, to enter rebuttals if they feel the reviewers have made substantive errors or to answer specific questions posed by the reviewers. The rebuttal is confined to 1,000 words in length (plain text) and must be self-contained. For instance, URLs to additional material are not allowed. The rebuttal period is for addressing factual errors in the reviews, not for providing revised text or new results that do not directly address reviewer questions. Any such novel material will be ignored by the reviewers. For more details, see the Rebuttal Process section of the Technical Papers FAQ.
+Between the end of the rebuttal period and the committee meeting, the senior reviewers will read all the submitted reviews (at least four), as well as the author rebuttals, confer intensively about the paper, and prepare a recommendation for the committee meeting. The three tertiary reviewers will see the author rebuttals and will participate in discussions about the paper. Due to the double-blind review process, the authors must maintain anonymity in their rebuttals. In addition, the tertiary reviewers do not know each other’s identities, so they too must maintain anonymity during the discussion. The preliminary recommendation agreed on at this stage will be either “conditionally accepted” or “rejected.” If an agreement on the recommendation cannot be reached, a third option is to “table” the paper for further review and discussion during the Technical Papers Committee meeting.
+If a paper is tabled, the senior reviewers will select one or more other members of the Technical Papers Committee to write extra reviews of the paper and be prepared to discuss it in detail at the meeting. The extra reviews will be written during the week before the committee meeting. If consensus still cannot be reached, it is even possible that additional extra reviews will be assigned during the meeting itself. An extra review can also be written by the primary; this can happen at any point during the discussion phase if the Primary has new insights that have not been raised by the other reviews. Any extra paper reviews will be provided to the authors after the meeting.
+After the rebuttal, and before or during the Technical Papers Committee meeting, the primary and secondary reviewers may recommend that a paper be accepted as a Conference Paper if (a) its preliminary recommendation is “rejected” or “tabled,” (b) the majority of the reviewers recommending rejection indicated that the primary reason is insufficient validation or comparisons, and (c) the submitted paper is at most nine pages long, excluding references. They make this recommendation when they believe that the paper contains important, although not thoroughly validated, new ideas with the potential to significantly advance the state of the art. The recommendation is presented to the Technical Papers Committee when the paper is discussed at the meeting.
+The full Technical Papers Committee meets to finalize conditional acceptance or rejection of each paper. In cases where a consensus on a paper was not reached during the pre-meeting discussion phase, additional committee members may read the paper, and their evaluations will be taken into account in the decision. Each paper is either accepted as a Journal Paper, accepted as a Conference Paper, or rejected.
+Members of the Technical Papers Committee, including the chairs, are not present when papers for which they have conflicts of interest are discussed. Papers are judged solely on their merit, as determined by the reviews. Although the acceptance rate of SIGGRAPH papers has remained stable in the range of ~20-30%, there is no quota for the number of papers that should be accepted by the SIGGRAPH 2027 Technical Papers Committee; this number will arise organically from the actions of the committee.
+Possible Outcomes for a Paper
+Email notifications of the Technical Papers Committee’s decisions will be sent following the committee meeting (see the Timeline below). The notifications will place each paper in one of the following categories.
+Conditionally accepted Journal Paper for presentation at SIGGRAPH 2027. The committee provides a list of required changes that must be performed to the paper for the work to be published.
+Conditionally accepted Conference Paper for presentation at SIGGRAPH 2027. The committee provides a list of required changes that must be performed to the paper for the work to be published, limited to changes that are satisfiable within a maximum of nine pages, excluding references.
+Rejected from SIGGRAPH 2027. Submissions that were deemed not suitable for the conference, or too flawed or incomplete to be accepted, will be rejected. In some cases, the reviewers may find enough merit in the submission that they encourage the authors to consider resubmitting to either ACM Transactions on Graphics or a future SIGGRAPH conference, with reviewer continuity. In this case, the review summary may include a set of suggested changes.
+Conditionally accepted papers undergo a second reviewing process, in which a member of the Technical Papers Committee verifies that the final version of the paper is acceptable, i.e., that any required changes have been made, and that other changes made by the authors have not compromised the paper in any way. This second and final stage determines the final acceptance status of all papers. The referees’ decisions are final. Papers that do not satisfy the referees in the second stage of reviewing and/or that are not uploaded in final form by the final deadline, together with the original or revised versions of the submitted supplementary material, will be rejected.
+One author of the paper, or an author’s designate in the unlikely event that none of the authors could attend the conference, must commit to presenting the paper in person at the SIGGRAPH 2027 conference in Anaheim, California. For the second consecutive year, we are implementing a deferral policy that allows authors who cannot attend the conference for verifiable reasons to defer their presentation under certain circumstances. See Deferrals below for details.
+Desk-Reject Conditions
+To keep the review process efficient and fair, a submission may be rejected without review. This can happen during the paper sort, or later on the recommendation of Primary and Secondary reviewers after they consult the Technical Papers Chair. A submission may be desk rejected if it meets any of the following conditions:
+it is clearly off topic for SIGGRAPH 2027 or clearly below the minimum quality standard of a SIGGRAPH paper;
+it is a double submission, meaning its claimed contributions have already been published or accepted at a peer-reviewed venue, or a substantially similar manuscript is under review elsewhere;
+it contains plagiarism, meaning ideas or content from others (including patents, textbooks, technical reports, theses, arXiv postings, or web content) are used without proper credit;
+it cites non-existent material or contains obvious factual inaccuracies, including those introduced through the use of Generative AI tools;
+it violates anonymity anywhere in the submitted materials (paper, video, images, supplemental material, code, data, or file metadata), including when an external link reveals the authors’ identity or when linked material was modified after the deadline;
+it does not follow the required submission format (ACM double-column `acmtog` format without any alteration, including the required citation style);
+its PDF contains a script that contacts the authors when the file is opened;
+Its PDF contains any form of prompt injection;
+by the Upload and Conflicts deadline (Friday, 29 January 2027, 22:00 UTC), any co-author has not confirmed their commitment to review;
+by the Upload and Conflicts deadline (Friday, 29 January 2027, 22:00 UTC), any co-author has not entered conflicts of interest;
+any author attempts to lobby a committee member or reviewer about the submission;
+any author of the submission did not complete their technical paper review duty for SIGGRAPH 2027.
+The chairs may decide to implement new desk rejection policies on the fly if there is a surge of submissions that appear suitable for desk rejection.
+Back to Top
+Upon Acceptance
+Notification
+Notification of conditional acceptances and rejections will be sent to authors, along with any extra reviews and possibly a list of required changes (see Timeline below). A member of the Technical Papers Committee, typically the primary reviewer, will be assigned as shepherd for the revision cycle.
+Title Changes and 50–word Summary
+A few days after notification, any changes to the paper title along with a 50-word description of your paper suitable for the website will be submitted in the “Stage 3 Program Material” form. Note: changes to the paper title must be approved by your referee.
+Revisions
+Authors of papers conditionally accepted by the committee must revise their submission for the second round of reviewing and deliver that material to Linklings.
+The deadlines for the revised version and camera-ready final version of your paper are listed in the Timeline below. During the week between these two dates, the referees and authors will communicate via the bulletin board process about the adequacy of the changes in the revisions. Sometimes, changes are not initially considered adequate, or introduce new problems, so further revision may be required. It is recommended to submit the initial revised version sooner than the deadline to provide more time for iterated revisions. It is hoped that all conditionally accepted papers will be accepted by the end of this process, but this is not guaranteed. When writing successive revisions, the referee’s job is made easier if authors use a different color for the added or revised text in each new version (please remember to remove these colors in the final version). It also helps to describe the changes in the bulletin board post to which the revision is attached.
+For Journal Papers, changes to paper length must be approved by the referee, and extensions of more than one page are unlikely to be granted. Conference Papers can be extended by one page in the camera-ready version only to accommodate the author list, author affiliations, and acknowledgements (no other content should be added, i.e., the anonymous version still must fulfill the paper length requirements discussed before).
+Camera Ready Final Version
+Once the reviewers have approved the paper, authors will finalize the preparation of their camera-ready paper. The camera-ready materials are not uploaded to Linklings, and are handled differently, depending on the type of acceptance, as follows.
+Conference Papers
+The final version is limited to at most 10 pages plus references (the nine pages of the submission plus one page for the author list, affiliations, copyright, and acknowledgements). The authors should deliver the source of the paper to The ACM Production System (or TAPS) for publication. TAPS accepts LaTeX or Word source documents and prepares the formatted PDF and HTML5 versions of one’s article for publication in the ACM Digital Library. Information on preparing and delivering materials to TAPS can be found here.
+Journal Papers
+The authors of Journal Papers will deliver the source material to Stephen Spencer, Publication Chair, who will deliver it to ACM for publication. This will be done through an email address that will be provided to the corresponding author upon acceptance.
+Supplemental Materials Submission (both Conference and Journal)
+After the submission of the “publication rights” form (eRights), a link will be provided to the corresponding author to upload the supplemental materials directly to ACM.
+See also the Publication tab below that explains how the publication rights and licensing are handled.
+In-Person Presentation
+For each accepted paper, one author is required to present in-person at SIGGRAPH 2027 in Anaheim, California, 8-12 August 2027. Following the oral presentations, the author is expected to participate in an interactive discussion poster session where they will have the opportunity to interact with participants in a more intimate setting. Additional information will be provided upon acceptance.
+For a second year, we are implementing a deferral policy that allows authors who cannot attend the conference for verifiable reasons to defer their presentation under certain circumstances. See Deferrals below for details.
+Papers Fast Forward Session
+For each presented paper (i.e., not deferred), one author is required to participate in the Papers Fast Forward session on-site in Anaheim, Sunday, 8 August 2027. In addition to the material that is part of your publication, you will be asked to provide a short presentation for the Papers Fast Forward. The authors will be given a short amount of time to summarize the paper and entice attendees to attend their paper presentation during the conference week. The deadline for the Papers Fast Forward pre-recorded video is 25 June 2027. Additional information will be provided upon acceptance.
+Presenter Recognition
+Contributor Registration Benefit: One author per accepted Paper receives a 25% discount on Full Conference registration.
+To present a paper at SIGGRAPH 2027, the author must be registered at the Full Conference registration level.
+You will receive an email by mid-May explaining how to access the registration discount code as well as instructions for registering. The author using the discount code is eligible for the early-bird registration rate regardless of when registration is completed. Any additional authors who will be presenting the paper are required to register at the appropriate registration level for the program, and prevailing registration rates will apply.
+Technical Papers Preview Trailer
+A Technical Papers Preview Trailer will be prepared from selected parts of the videos accompanying accepted papers. The preview will appear in the Electronic Theater at the conference and may also be used to publicize the Technical Papers program inside and outside the conference, like on the web. If a section of your video is selected, you will be asked to provide a high-quality rendering of that clip. Therefore, if you submit a video accompanying your paper, please keep your raw data available for that purpose.
+Back to Top
+Publication
+Accepted Conference Papers will appear in the conference proceedings, and Journal Papers will be published as a special issue of ACM Transactions on Graphics.
+See the ACM Publication Rights & Licensing Policy here.
+ACM Rights Management Form
+If your work is accepted for presentation at SIGGRAPH 2027, you must complete the ACM Rights Management Form. The form will be sent to the corresponding author per accepted paper. If the corresponding author for an accepted paper is affiliated with an institution that is part of the ACM OPEN program, and their email address is associated with that institution, their paper can be published Open Access without having to pay the APC (see more information under ACM’s New Open Access Publishing Model). If you are the corresponding author for a paper and your institution is part of that program, make sure you are using your institution’s email address and not a personal email address for correspondence.
+Third Party Material
+You must have permission from the owner or copyright holder to use any images or video (or provide rationale for using them without permission) that you do not own in your submitted paper or supplementary material. ACM has a clear policy and procedures for handling Third-Party Material.
+Supplemental Materials
+Any material that supports a paper’s acceptance for publication must be available as part of the final publication, with the exception of specific “For review only” items as mentioned in the Submission Requirements tab above. Thus, all such material uploaded for review in the “Anonymous Supplementary Materials section of the submission form, including supplementary text, images, and videos, is subject to the ACM copyright policy, and the required permission forms must be completed upon acceptance. If it subsequently becomes apparent that the necessary permissions cannot be given for publication of material that is substantially similar to that submitted for review, acceptance of the paper may be withdrawn. Upon acceptance, authors must deliver final versions of their papers and their supplementary material. The material will be made available in the ACM Digital Library from the paper’s landing page.
+For authors who promise to make code/data available, and/or where the release of this code/data is a condition of acceptance (regardless of whether or not it was originally included in submitted materials), that should also be included either in supplemental materials or on a publicly accessible website or repository. The deadline for this purpose is before the publication of the paper (see Timeline), and the paper may be withdrawn if the code/datasets are not available in time.
+Important Update on ACM’s Open Access Publishing Model for 2027 ACM Conferences
+All ACM publications, including those from ACM-sponsored conferences, are 100% Open Access. Authors have two primary options for publishing Open Access articles with ACM: the ACM Open institutional model or by paying Article Processing Charges (APCs). With ~3,000 institutions already part of ACM Open, the majority of ACM-sponsored conference papers will not require APCs from authors or conferences (currently, around 76%).
+Authors from institutions not participating in ACM Open will need to pay an APC to publish their papers, unless they qualify for a financial or discretionary waiver. To find out whether an APC applies to your article, please consult the list of participating institutions in ACM Open and review the APC Waivers and Discounts Policy. Please keep in mind that waivers are rare and are granted based on specific criteria set by ACM.
+To support authors and institutions as they continue to adapt to ACM’s Open Access publishing model, the ACM Council has approved subsidized APC rates for calendar year 2027, allowing more time for institutions to join ACM Open. The subsidy will offer:
+$500 USD APC for ACM/SIG members
+$750 USD for non-members
+This represents a 29% discount off current APC list pricing, funded directly by ACM. Authors are encouraged to help advocate for their institutions to join ACM Open during this transition period.
+This temporary subsidized pricing will apply to all conferences scheduled for 2027.
+ORCID Mandate
+ACM requires that all accepted journal authors register and provide ACM with valid ORCIDs prior to paper publication. Corresponding authors are responsible for collecting these ORCIDs from co-authors and providing them to ACM as part of the ACM eRights selection process. You and your co-authors can create and register your ORCIDs at https://orcid.org/register. ACM only requires you to complete the initial ORCID registration process. However, ACM encourages you to take the additional step to claim ownership of all of your published works via the ORCID site.
+Promotional Use
+Your representative image and text may be used for promotional purposes. Several SIGGRAPH 2027 programs may prepare preview videos for pre-conference promotion of accepted content, which may include a portion of the video you submitted for review. You have the option to grant or deny us the ability to use the representative image and submitted video for these purposes.
+Back to Top
+Deferrals
+Authors of papers (conditionally) accepted to SIGGRAPH 2027 may request to defer their in-person presentation to SIGGRAPH Asia 2027 due to systemic hurdles associated with the Anaheim location, such as access constraints. See the full details of the policy here. To be considered for a deferred presentation, the request should be submitted by 19 April 2027. Decisions will be announced by 30 April 2027.
+Back to Top
+Timeline
+All deadlines are 22:00 UTC/GMT unless otherwise noted.
+21 January 2027
+Submission form deadline
+One of the authors must start a submission in the online submission system “Linklings” and provide basic information about the paper, including the complete list of authors and abstract. After this deadline, no new submissions can be added, and the list of authors cannot be changed.
+28 January 2027
+Paper deadline
+Basic information about your submission, such as contact details of the corresponding authors, paper title, and paper length, is required. Additionally, the submitted paper in PDF format and a representative image must be uploaded, along with any video, code and data, and other supplemental material if applicable. Alternatively, MD5 checksums may be uploaded in lieu of any of the files involved in the submission.
+29 January 2027
+Upload deadline
+If MD5 checksums were submitted by the Paper deadline (as described above), files that match the checksums can be submitted until this deadline. All authors must enter their complete and valid conflict of interest and research expertise data in Linklings by this deadline.
+At this date, all authors must have validated the Linklings field indicating their willingness to act as reviewers upon request from the SIGGRAPH 2027 Technical Papers Committee, which may ask an author submitting N papers to review up to N papers. Failure to comply with this mandatory validation will result in desk rejection. No deadline extension will be granted.
+8 March 2027
+Reviews available for authors & rebuttal begins
+15 March 2027
+Rebuttals due
+5 April 2027
+Decisions announced
+4 May 2027
+Revised paper submitted by authors for final review
+11 May 2027
+Final version deadline
+25 June 2027
+Pre-recorded Papers Fast Forward video deadline
+23 July 2027
+Official publication date for both the SIGGRAPH 2027 Conference Papers Proceedings and the Technical Papers TOG Issue (Volume 46, Issue No. 4 of ACM Transactions on Graphics)
+Please note: The official publication date is the date the proceedings are made available in the ACM Digital Library. This date may be up to two weeks prior to the first day of your conference. The official publication date affects the deadline for any patent filings related to published work. (For those rare conferences whose proceedings are published in the ACM Digital Library after the conference is over, the official publication date remains the first day of the conference.)
+8 August 2027
+Papers Fast Forward Session
+8-12 August 2027
+SIGGRAPH 2027
+Anaheim Convention Center
+Anaheim, California
+Back to Top
+Submissions
+Deadline
+Submissions Form & Conflicts
+Thu, 21 January 2027
+22:00 +00:00 GMT
+Thu, 21 Jan 2027 22:00 +00:00
+2027-01-21 22:00
+Submit
+Convert Time Zone
+Deadline
+Paper Deadline
+Thu, 28 January 2027
+22:00 +00:00 GMT
+Thu, 28 Jan 2027 22:00 +00:00
+2027-01-28 22:00
+Submit
+Convert Time Zone
+Deadline
+Upload Deadline
+Fri, 29 January 2027
+22:00 +00:00 GMT
+Fri, 29 Jan 2027 22:00 +00:00
+2027-01-29 22:00
+Submit
+Convert Time Zone
+Additional Links
+Technical Papers Submissions FAQ
+English Review Service
+Reviewer Instructions & Ethics of Review
+Anonymity Policy
+Share This Page
+Facebook
+Twitter
+LinkedIn
+Technical Papers Chair
+Tamy Boubekeur
+Join Us at SIGGRAPH 2027
+Register
+Submit
+Exhibit
+Save the Date
+Conference – 8–12 AUG 2027
+Exhibition – 10-12 AUG 2027
+Anaheim Convention Center
+800 West Katella Avenue
+Anaheim, CA 92802
+Sponsor SIGGRAPH
+Exhibitor and Sponsor Opportunities
+Resources
+For The Press
+For Participants
+Directories
+Sitemap
+2027 Committee
+Get in Touch
+Contact Us
+Join Mailing List
+ACM Policies & Blog
+Anti-Harassment
+ACM Privacy Policy
+ACM SIGGRAPH Blog
+#SIGGRAPH2027
+News & Events
+FacebookTwitterInstagramYouTubeLinkedInFlickr
+&copy; 2026 SIGGRAPH. All rights reserved.
+The 54th International Conference & Exhibition On Computer Graphics & Interactive Techniques
+Conference
+General Conference Information
+Why Attend?
+Sustainability
+Programs
+ACM SIGGRAPH 365
+Exhibit
+Exhibit at SIGGRAPH
+Attend
+Travel
+Hotels
+International Visitors
+Safety
+Volunteer
+SIGGRAPH 2027 Committee
+Conference Volunteer Opportunities
+ACM SIGGRAPH Volunteer Opportunities
+Submit
+Register
+Search Site
+Secret Link
